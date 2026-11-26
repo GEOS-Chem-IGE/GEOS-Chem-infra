@@ -115,13 +115,13 @@ ln -sv /workdir2/<your-username>/<run-dir>/* .
 cd "$WORKDIR/<run-dir>"
 
 # Template job scripts
-cp -iv "$WORKDIR/GEOS-Chem-infra/run/<platform>/*.sh ."
+cp -iv "$WORKDIR/GEOS-Chem-infra/run/<platform>/"*.sh .
 ```
 
 On GRICAD/CIMENT, you also need to copy the environment activation script:
 
 ```bash
-cp -iv "$WORKDIR/GEOS-Chem-infra/run/ciment/gcclassic-gnu14.env ."
+cp -iv "$WORKDIR/GEOS-Chem-infra/run/ciment/gcclassic-gnu14.env" .
 ```
 
 5. Build the model.
@@ -447,7 +447,7 @@ The `/home/PROJECTS/pr-geoschem` project contains an environment constructed wit
 
 ```bash
 cd <run-dir>
-cp -iv "$WORKDIR/GEOS-Chem-infra/run/ciment/gcclassic-gnu14.env ."
+cp -iv "$WORKDIR/GEOS-Chem-infra/run/ciment/gcclassic-gnu14.env" .
 ```
 
 You should copy the script rather than using a symbolic link because the script might be modified in the future.
@@ -467,7 +467,7 @@ You should copy these example job scripts from `$WORKDIR/GEOS-Chem-infra/run/<pl
 
 ```bash
 cd <run-dir>
-cp -iv "$WORKDIR/GEOS-Chem-infra/run/<platform-name>/*.sh ."
+cp -iv "$WORKDIR/GEOS-Chem-infra/run/<platform-name>/"*.sh .
 ```
 
 > [!IMPORTANT]
