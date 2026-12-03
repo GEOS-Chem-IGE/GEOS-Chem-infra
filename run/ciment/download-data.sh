@@ -72,9 +72,8 @@ if [ ! -f "$DRY_RUN_LOG" ]; then
   fail
 fi
 
-# Load the GCClassic micromamba environment
-source /home/PROJECTS/pr-geoschem/geos-chem-setup/init-mamba.sh
-micromamba activate gcclassic-gnu14
+# Activate the GCClassic environment
+source gcclassic-gnu14.env
 
 # Download missing input data
 python download_data.py "$DRY_RUN_LOG" geoschem+"$method"
